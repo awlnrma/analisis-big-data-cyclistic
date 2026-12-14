@@ -1,4 +1,3 @@
-```markdown
 # UAS Analisis Big Data: Pipeline Hadoop dan Spark dengan Docker
 
 Analisis pola penggunaan layanan bike share Cyclistic (member vs casual) tahun 2020 menggunakan HDFS, YARN/MapReduce, dan Apache Spark yang berjalan di Docker Compose.
@@ -24,11 +23,6 @@ Analisis pola penggunaan layanan bike share Cyclistic (member vs casual) tahun 2
 ## 3. Arsitektur
 ```text
 CSV (data/) -> HDFS -> MapReduce (YARN) -> Spark (DataFrame + SQL) -> Parquet di HDFS -> Visualisasi
-
-```
-
-Komponen (semua di Docker): NameNode, DataNode, ResourceManager, NodeManager, Spark Master, Spark Worker.
-
 ## 4. Struktur Folder
 
 ```text
