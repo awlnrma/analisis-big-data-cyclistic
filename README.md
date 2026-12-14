@@ -24,6 +24,7 @@ Analisis pola penggunaan layanan bike share Cyclistic (member vs casual) tahun 2
 CSV (data/) -> HDFS -> MapReduce (YARN) -> Spark (DataFrame + SQL) -> Parquet di HDFS -> Visualisasi
 
 ## 4. Struktur Folder
+Plaintext
 .
 ├── docker-compose.yaml    # definisi semua service (6 container)
 ├── hadoop.env             # konfigurasi Hadoop
