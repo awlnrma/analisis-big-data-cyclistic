@@ -126,7 +126,3 @@ Dari 3.541.683 baris data mentah, proses *data cleaning* menghasilkan **3.527.70
 1. **Pola Hari dan Jam Penggunaan:** Pengguna *member* lebih aktif pada hari kerja (*weekdays*) khususnya sore hari (jam pulang kerja), sedangkan pengguna *casual* lebih dominan pada akhir pekan (*weekend*), terutama siang hingga sore hari. Secara keseluruhan, Sabtu merupakan hari tersibuk (623.557 perjalanan) dan pukul 17.00–17.59 menjadi jam tersibuk (369.155 perjalanan).
 2. **Waktu Penggunaan Tertinggi:** Kombinasi hari dan jam tertinggi secara keseluruhan dan pada kelompok *member* terjadi pada **Rabu pukul 17.00–17.59** (59.478 perjalanan keseluruhan; 40.843 perjalanan *member*), sementara puncak penggunaan *casual* terjadi pada **Sabtu pukul 14.00–14.59** (30.563 perjalanan).
 3. **Jenis Sepeda dan Stasiun Terpopuler:** **Docked bike** menjadi jenis sepeda paling banyak digunakan oleh kedua kelompok (1.812.624 perjalanan *member* dan 1.140.025 perjalanan *casual*), diikuti *electric bike* dan *classic bike*. Stasiun paling populer untuk *casual* adalah **Streeter Dr & Grand Ave** (26.009 awal; 28.513 akhir), sedangkan bagi *member* adalah **Clark St & Elm St** (20.400 awal; 21.050 akhir).
-
-```
-
-```
